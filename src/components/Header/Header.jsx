@@ -1,13 +1,18 @@
 import "./Header.css";
+import { FaUserCircle } from "react-icons/fa";
 
 function Header() {
   return (
     <header className="header">
-      <h1>Dashboard</h1>
 
-      <div className="user">
-        👤 Erwan
+      <div className="logo">
+        ⏰ WorkTime
       </div>
+
+      <div className="profile">
+        <FaUserCircle size={32}/>
+      </div>
+
     </header>
   );
 }

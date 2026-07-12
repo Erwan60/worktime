@@ -1,30 +1,56 @@
+import { NavLink } from "react-router-dom";
 import "./Sidebar.css";
-import { Link } from "react-router-dom";
-import { FaHome, FaCalendarAlt, FaUser } from "react-icons/fa";
 
-function Sidebar() {
-  return (
-    <aside className="sidebar">
-      <h2 className="logo">WorkTime</h2>
 
-      <nav>
-        <Link to="/">
-          <FaHome />
-          <span>Dashboard</span>
-        </Link>
+function Sidebar(){
 
-        <Link to="/schedule">
-          <FaCalendarAlt />
-          <span>Horaires</span>
-        </Link>
+return (
 
-        <Link to="/profile">
-          <FaUser />
-          <span>Profil</span>
-        </Link>
-      </nav>
-    </aside>
-  );
+<aside className="sidebar">
+
+<h2>⏱ WorkTime</h2>
+
+
+<nav>
+
+<NavLink to="/">
+🏠 Dashboard
+</NavLink>
+
+
+<NavLink to="/schedule">
+📅 Horaires
+</NavLink>
+
+
+<NavLink to="/salary">
+💶 Salaire
+</NavLink>
+
+
+<NavLink to="/statistics">
+📊 Statistiques
+</NavLink>
+
+
+<NavLink to="/exports">
+📄 Exports
+</NavLink>
+
+
+<NavLink to="/profile">
+👤 Profil
+</NavLink>
+
+
+</nav>
+
+
+</aside>
+
+)
+
 }
+
 
 export default Sidebar;
